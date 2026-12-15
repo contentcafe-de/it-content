@@ -220,4 +220,3 @@ details p { margin: var(--abstand-s) 0 0; }
 }
 
 .abschnitt-cta { margin-top: var(--abstand-l); }
-.raster-cta { display: flex; align-items: center; }
