@@ -220,3 +220,139 @@ details p { margin: var(--abstand-s) 0 0; }
 }
 
 .abschnitt-cta { margin-top: var(--abstand-l); }
+
+/* Akzente */
+/* Schlüsselwort in Überschriften: türkiser Textmarker */
+.markiert {
+  background: linear-gradient(transparent 58%, rgba(92, 225, 208, 0.45) 58%, rgba(92, 225, 208, 0.45) 92%, transparent 92%);
+  padding: 0 0.1em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.kontakt .markiert { background: none; padding: 0; color: var(--farbe-leucht); }
+
+
+/* Kacheln heben sich beim Darüberfahren leicht an */
+.karte { transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
+.karte:hover {
+  transform: translateY(-4px);
+  border-color: var(--farbe-akzent);
+  box-shadow: 0 10px 24px rgba(12, 22, 38, 0.08);
+}
+
+/* Großes Anführungszeichen über den Kundenstimmen */
+.stimme blockquote::before {
+  content: "\201C"; display: block;
+  font-family: Georgia, "Times New Roman", serif; font-style: normal; font-weight: 700;
+  font-size: 4rem; line-height: 0.8; color: var(--farbe-leucht);
+  margin-bottom: 0.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .karte { transition: none; }
+  .karte:hover { transform: none; }
+}
+
+/* Problem-Abschnitt mit Ticketkarte */
+.problem-raster { display: grid; gap: var(--abstand-xl); align-items: center; }
+.problem-text { max-width: 42rem; }
+.ticket {
+  background: var(--farbe-flaeche);
+  border: 1px solid var(--farbe-linie); border-left: 4px solid var(--farbe-leucht);
+  border-radius: var(--radius);
+  padding: var(--abstand-m) var(--abstand-l);
+  box-shadow: 0 14px 30px rgba(12, 22, 38, 0.10);
+  max-width: 22rem; width: 100%; justify-self: center;
+  transform: rotate(-2deg);
+  font-size: 0.95rem;
+}
+.ticket-kopf {
+  display: flex; justify-content: space-between; gap: var(--abstand-s); flex-wrap: wrap;
+  font-family: var(--schrift-mono); font-size: 0.8rem; color: var(--farbe-text-leise);
+}
+.ticket-prio { color: #6b7686; }
+.ticket-prio::before { content: "▾ "; }
+.ticket-titel { font-weight: 700; font-size: 1.15rem; margin: var(--abstand-s) 0 var(--abstand-m); }
+.ticket-daten { margin: 0 0 var(--abstand-m); display: grid; gap: 0.35rem; }
+.ticket-daten div { display: flex; justify-content: space-between; gap: var(--abstand-m); }
+.ticket-daten dt { color: var(--farbe-text-leise); }
+.ticket-daten dd { margin: 0; font-weight: 600; }
+.ticket-status {
+  font-family: var(--schrift-mono); font-size: 0.8rem; font-weight: 600;
+  background: #eef1f5; color: #4a5567; border-radius: 4px; padding: 0.1rem 0.45rem;
+}
+.ticket-kommentar {
+  display: flex; align-items: center; gap: 0.6rem; margin: 0;
+  padding-top: var(--abstand-m); border-top: 1px dashed var(--farbe-linie);
+  font-style: italic; color: var(--farbe-text-leise);
+}
+.ticket-avatar {
+  flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--farbe-tief); color: var(--farbe-leucht);
+  font-family: var(--schrift-mono); font-style: normal; font-size: 0.75rem; font-weight: 700;
+}
+@media (min-width: 900px) {
+  .problem-raster { grid-template-columns: 22rem 1fr; }
+}
+
+/* IT-Texter-Abschnitt mit Kippschaltern */
+.texter-raster { display: grid; gap: var(--abstand-xl); align-items: center; }
+.texter-text { max-width: 42rem; }
+.schalter-panel {
+  background: var(--farbe-tief); color: #dbe3ef;
+  border-radius: var(--radius); padding: var(--abstand-m) var(--abstand-l);
+  box-shadow: 0 14px 30px rgba(12, 22, 38, 0.18);
+  max-width: 22rem; width: 100%; justify-self: center;
+}
+.schalter-titel {
+  font-family: var(--schrift-mono); font-size: 0.8rem; color: #8b97a8;
+  margin: 0 0 var(--abstand-s); padding-bottom: var(--abstand-s);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.schalter-zeile {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--abstand-m);
+  padding: 0.65rem 0; color: #8b97a8;
+}
+.schalter-zeile.ist-an { color: #fff; font-weight: 600; }
+.schalter {
+  flex: none; position: relative; width: 2.75rem; height: 1.5rem; border-radius: 999px;
+  background: #2a3a52;
+}
+.schalter::after {
+  content: ""; position: absolute; top: 0.2rem; left: 0.2rem;
+  width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #8b97a8;
+}
+.ist-an .schalter { background: var(--farbe-leucht); }
+.ist-an .schalter::after { left: auto; right: 0.2rem; background: var(--farbe-tief); }
+@media (min-width: 900px) {
+  .texter-raster { grid-template-columns: 22rem 1fr; }
+}
+/* Schalter-Feld hell statt dunkel */
+.schalter-panel {
+  background: var(--farbe-flaeche); color: var(--farbe-text);
+  border: 1px solid var(--farbe-linie);
+  box-shadow: 0 14px 30px rgba(12, 22, 38, 0.10);
+}
+.schalter-titel { color: var(--farbe-text-leise); border-bottom-color: var(--farbe-linie); }
+.schalter-zeile { color: var(--farbe-text-leise); }
+.schalter-zeile.ist-an { color: var(--farbe-text); }
+.schalter { background: #dde3ec; }
+.schalter::after { background: #fff; box-shadow: 0 1px 3px rgba(12, 22, 38, 0.25); }
+.ist-an .schalter { background: var(--farbe-akzent); }
+.ist-an .schalter::after { background: #fff; }
+
+/* Blinzeln: das Foto mit geschlossenen Augen blitzt alle paar Sekunden kurz auf */
+.hero-bildrahmen { position: relative; justify-self: center; width: 100%; max-width: 460px; }
+.hero-bildrahmen .hero-foto { display: block; }
+.blinzeln {
+  position: absolute; inset: 0;
+  opacity: 0; pointer-events: none;
+  animation: blinzeln 6s infinite;
+}
+@keyframes blinzeln {
+  0%, 93% { opacity: 0; }
+  94%, 96.5% { opacity: 1; }
+  97.5%, 100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blinzeln { display: none; }
+}
