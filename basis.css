@@ -1,0 +1,103 @@
+/* Basis-Gestaltung für alle Websites im Studio.
+   Projekte überschreiben die Variablen in ihrer eigenen style.css. */
+
+:root {
+  --farbe-primaer: #2f5d50;
+  --farbe-primaer-hell: #e6efe9;
+  --farbe-akzent: #d9822b;
+  --farbe-text: #1f2523;
+  --farbe-text-leise: #5b6461;
+  --farbe-hintergrund: #fbfaf7;
+  --farbe-flaeche: #ffffff;
+  --farbe-linie: #e3e0d8;
+
+  --schrift-text: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --schrift-titel: Georgia, "Times New Roman", serif;
+
+  --abstand-s: 0.5rem;
+  --abstand-m: 1rem;
+  --abstand-l: 2rem;
+  --abstand-xl: 4rem;
+
+  --radius: 12px;
+  --breite-max: 1100px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--schrift-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--farbe-text);
+  background: var(--farbe-hintergrund);
+}
+
+img { max-width: 100%; display: block; }
+
+h1, h2, h3 {
+  font-family: var(--schrift-titel);
+  line-height: 1.2;
+  margin: 0 0 var(--abstand-m);
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
+h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 var(--abstand-m); }
+
+a { color: var(--farbe-primaer); }
+
+.container {
+  width: 100%;
+  max-width: var(--breite-max);
+  margin: 0 auto;
+  padding: 0 var(--abstand-m);
+}
+
+section { padding: var(--abstand-xl) 0; }
+
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  background: var(--farbe-akzent);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.button:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.button:focus-visible { outline: 3px solid var(--farbe-primaer); outline-offset: 3px; }
+
+.raster {
+  display: grid;
+  gap: var(--abstand-l);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.karte {
+  background: var(--farbe-flaeche);
+  border: 1px solid var(--farbe-linie);
+  border-radius: var(--radius);
+  padding: var(--abstand-l);
+}
+
+.platzhalter {
+  background: var(--farbe-primaer-hell);
+  border: 2px dashed var(--farbe-primaer);
+  border-radius: var(--radius);
+  color: var(--farbe-primaer);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: var(--abstand-l);
+  min-height: 220px;
+  font-size: 0.95rem;
+}
+
+.leise { color: var(--farbe-text-leise); }
