@@ -347,6 +347,7 @@ details p { margin: var(--abstand-s) 0 0; }
   position: absolute; inset: 0;
   opacity: 0; pointer-events: none;
   animation: blinzeln 6s infinite;
+  animation-delay: -4s; /* erstes Blinzeln schon nach knapp 2 Sekunden */
 }
 @keyframes blinzeln {
   0%, 93% { opacity: 0; }
