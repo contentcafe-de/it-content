@@ -346,13 +346,13 @@ details p { margin: var(--abstand-s) 0 0; }
 .blinzeln {
   position: absolute; inset: 0;
   opacity: 0; pointer-events: none;
-  animation: blinzeln 4s infinite;
-  animation-delay: -1.8s; /* erstes Blinzeln schon nach knapp 2 Sekunden */
+  animation: blinzeln 2.5s infinite;
+  animation-delay: -1.02s; /* erstes Blinzeln nach 1,2 Sekunden, danach alle 2,5 Sekunden */
 }
 @keyframes blinzeln {
-  0%, 90% { opacity: 0; }
-  91.5%, 95.5% { opacity: 1; }
-  97%, 100% { opacity: 0; }
+  0%, 88.8% { opacity: 0; }
+  91.2%, 97.6% { opacity: 1; }
+  100% { opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .blinzeln { display: none; }
