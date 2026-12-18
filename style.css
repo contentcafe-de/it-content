@@ -357,3 +357,7 @@ details p { margin: var(--abstand-s) 0 0; }
 @media (prefers-reduced-motion: reduce) {
   .blinzeln { display: none; }
 }
+
+/* Logo-Zeichen (Feder mit Code-Klammern) vor dem Schriftzug */
+.logo { display: inline-flex; align-items: center; }
+.logo-zeichen { width: auto; height: 0.98em; display: block; margin-right: 0.35rem; }
