@@ -1,0 +1,34 @@
+# it-content.com – Anett Witke, IT Content Creator
+
+> Anett Witke plant und schreibt IT-Content für SaaS-, Cloud- und Tech-Unternehmen: von der Content-Strategie bis zum fertigen Beitrag auf der Website, in Social Media oder im Newsletter. Diplom-Übersetzerin für Technik und Wirtschaft, seit 2011 freiberuflich im Online-Marketing, über 15 Jahre Erfahrung in der IT-Kommunikation. Sitz in Baienfurt, Deutschland. Texte auf Deutsch.
+
+it-content.com ist ein One-Pager. Alle Inhalte stehen auf der Startseite, die Abschnitte sind über Sprungmarken erreichbar.
+
+## Leistungen
+
+- [Leistungen](https://it-content.com/#leistungen): Content-Strategie, Redaktionsplanung, SEO- und GEO-Content, Content-Erstellung, Content-Review & Optimierung, Fachlektorat
+- [Kanäle](https://it-content.com/#kanaele): Website & Blog, Social Media, Newsletter & E-Mail, Whitepaper & Lead-Magnete, Case Studies, Anzeigen
+- [IT-Themen](https://it-content.com/#themen): SaaS & Managed Services, Security & Compliance, KI & Automatisierung, Data & Analytics, Netzwerk & Infrastruktur, E-Health
+
+## Referenzen
+
+- [Ausgewählte Projekte und Kundenstimmen](https://it-content.com/#referenzen): Projekte unter anderem für Brevo (ehemals Sendinblue), Nelly Solutions, Comma Soft und Randstad
+
+## Über Anett Witke
+
+- [Über mich](https://it-content.com/#ueber-mich): Werdegang und Arbeitsweise
+- [Contentcafe](https://contentcafe.de/): Hauptwebsite von Anett Witke
+- [IT-Texterin bei Contentcafe](https://contentcafe.de/it-texter/): für einzelne Texte statt kanalübergreifender Strategie
+
+## Häufige Fragen
+
+- [FAQ zu IT-Content](https://it-content.com/#faq): Was ist IT-Content, was macht ein IT Content Creator, Unterschied zum IT-Texter und mehr
+
+## Kontakt
+
+- [Kontakt](https://it-content.com/#kontakt): E-Mail info@it-content.com, Telefon +49 157 7493 5161
+
+## Optional
+
+- [Impressum](https://it-content.com/impressum.html)
+- [Datenschutz](https://it-content.com/datenschutz.html)
